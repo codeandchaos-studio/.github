@@ -1,8 +1,8 @@
-**<div align="center">
+<div align="center">
 
 <br />
 
-<img src="./assets/brand/brand-header-logo.png" alt="CODE & CHAOS : we build stuff." width="540" />
+<img src="./assets/brand-header-logo.png" alt="CODE & CHAOS : we build stuff." width="540" />
 
 <br /><br />
 
@@ -101,4 +101,3 @@ We keep our blueprints out in the open so you can read, audit, and explore our w
 *Handcrafted human software engineering. All Rights Reserved.*
 
 </div>
-**

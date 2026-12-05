@@ -1,4 +1,4 @@
-<div align="center">
+**<div align="center">
 
 <br />
 
@@ -101,3 +101,4 @@ We keep our blueprints out in the open so you can read, audit, and explore our w
 *Handcrafted human software engineering. All Rights Reserved.*
 
 </div>
+**

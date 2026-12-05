@@ -2,7 +2,7 @@
 
 <br />
 
-<img src="./public/assets/brand/brand-header-logo.png" alt="CODE & CHAOS : we build stuff." width="540" />
+<img src="./assets/brand/brand-header-logo.png" alt="CODE & CHAOS : we build stuff." width="540" />
 
 <br /><br />
 
